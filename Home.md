@@ -8,16 +8,16 @@ Stránky odpovídají záložkám v horní navigaci administrace:
 
 | Stránka | K čemu slouží |
 |---|---|
-| [[📋 Dokumenty|Dokumenty]] | Vyhledávání a filtrování dokumentů v indexu, hromadné operace (licence, sbírky, úvodní stránka, reindexace) |
-| [[🔍 UUID Analyzátor|UUID Analyzátor]] | Kontrola stavu konkrétních dokumentů podle seznamu UUID |
-| [[⚙ Operace|Operace]] | Reindexace, odstranění a změna licence podle UUID, stav indexu |
-| [[🗂️ Sbírky|Sbírky]] | Správa sbírek a jejich obsahu |
-| [[📝 Kurátorské seznamy|Kurátorské seznamy]] | Interní pracovní seznamy dokumentů |
-| [[📜 Procesy|Procesy]] | Sledování procesů v Krameriovi |
-| [[👥 Aktivita uživatelů|Aktivita uživatelů]] | Přístupy uživatelů podle statistik |
-| [[⚙️ Konfigurace|Konfigurace]] | Nastavení webu pro čtenáře, úvodní stránky, licencí a oprávnění |
-| [[🌐 IP adresy|IP adresy]] | Aktivita podle IP adres a zákazy |
-| [[📊 Statistiky|Statistiky]] | Přehledy a analytika |
+| [📋 Dokumenty](Dokumenty) | Vyhledávání a filtrování dokumentů v indexu, hromadné operace (licence, sbírky, úvodní stránka, reindexace) |
+| [🔍 UUID Analyzátor](UUID-Analyzátor) | Kontrola stavu konkrétních dokumentů podle seznamu UUID |
+| [⚙ Operace](Operace) | Reindexace, odstranění a změna licence podle UUID, stav indexu |
+| [🗂️ Sbírky](Sbírky) | Správa sbírek a jejich obsahu |
+| [📝 Kurátorské seznamy](Kurátorské-seznamy) | Interní pracovní seznamy dokumentů |
+| [📜 Procesy](Procesy) | Sledování procesů v Krameriovi |
+| [👥 Aktivita uživatelů](Aktivita-uživatelů) | Přístupy uživatelů podle statistik |
+| [⚙️ Konfigurace](Konfigurace) | Nastavení webu pro čtenáře, úvodní stránky, licencí a oprávnění |
+| [🌐 IP adresy](IP-adresy) | Aktivita podle IP adres a zákazy |
+| [📊 Statistiky](Statistiky) | Přehledy a analytika |
 
 ## Přihlášení
 
