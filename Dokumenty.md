@@ -4,6 +4,18 @@
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
 # Dokumenty
 
 Stránka **📋 Dokumenty** je hlavní pracovní obrazovka K7 admin. Slouží k vyhledávání a filtrování dokumentů v indexu zvolené instance Kramerius 7 a k hromadným administrátorským operacím nad vybranými záznamy (licence, sbírky, úvodní stránka, kurátorské seznamy, reindexace, mazání).
@@ -111,6 +123,17 @@ Po zaškrtnutí jednoho nebo více záznamů se ve spodní liště zobrazí poč
 | **🗂 Sbírka** | Přidá dokumenty do vybrané sbírky v Krameriovi – **sbírku vidí i čtenáři**. Odkaz *⚙ Spravovat sbírky* otevře správu sbírek. |
 | **⭐ Úvodní stránka** | Přidá díla do vybraného seznamu na úvodní stránce webu – **objeví se tam hned**. Odkaz *⚙ Upravit úvodní stránku* otevře nastavení úvodní stránky. |
 | **📋 Kurátorský seznam** | Přidá dokumenty do interního pracovního seznamu v administraci – **čtenáři ho nevidí**. Odkaz *⚙ Spravovat seznamy* otevře správu kurátorských seznamů. |
+
+#### Přidání dokumentu na úvodní stránku
+
+1. Vyhledejte dokumenty a zaškrtněte je v tabulce.
+2. Ve spodní liště klikněte na **⭐ Úvodní stránka**.
+3. V okně *Přidat na úvodní stránku* vyberte seznam (např. *Výběr z nejčtenějších knih*). Volbou **＋ Nový úvodní seznam…** lze založit nový.
+4. Klikněte na **➕ Přidat** – díla se na úvodní stránce webu objeví hned.
+
+![Přidání dokumentů na úvodní stránku](https://github.com/user-attachments/assets/85f5a4cc-594d-4481-b1c3-9b51c9148487)
+
+Pořadí a podobu sekcí úvodní stránky upravíte tlačítkem **⚙ Upravit úvodní stránku** (vede do [[Konfigurace|Konfigurace]] → Úvodní stránka).
 
 ### Indexace
 
