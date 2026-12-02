@@ -1,10 +1,15 @@
+
+
+
+
+
+
 # Dokumenty
 
 Stránka **📋 Dokumenty** je hlavní pracovní obrazovka K7 admin. Slouží k vyhledávání a filtrování dokumentů v indexu zvolené instance Kramerius 7 a k hromadným administrátorským operacím nad vybranými záznamy (licence, sbírky, úvodní stránka, kurátorské seznamy, reindexace, mazání).
 
 Počet dokumentů v indexu (podle aktuálního filtru) je vidět přímo na záložce *Dokumenty* v horní navigaci.
 
-![Přehled stránky Dokumenty](https://github.com/user-attachments/assets/ef920423-749b-4068-9be7-648334014bd6)
 
 > **Poznámka:** V hlavičce aplikace se volí **Instance** (knihovna), se kterou pracujete. Všechny údaje i akce na stránce se vztahují k této instanci. Bez přihlášení nebo bez administrátorských oprávnění běží aplikace v režimu **👁 Pouze čtení** – vyhledávání a kopírování funguje, akce měnící data jsou skryté.
 
@@ -40,7 +45,7 @@ Přepínač nad filtry určuje, jakou úroveň dokumentů tabulka zobrazuje:
 
 Tlačítkem **🔍 Hledat** se filtr použije, **✕ Vymazat** vrátí všechny filtry do výchozího stavu. Nad i pod tabulkou je stránkování s celkovým počtem stran a záznamů.
 
-![Filtrování podle autora](https://github.com/user-attachments/assets/e4b24da7-46e6-4053-9cec-a99667a3103b)
+![Režim zobrazení a filtry](https://github.com/user-attachments/assets/e61207f8-f775-4b0b-a9b8-584b17023fde)
 
 ---
 
@@ -60,6 +65,10 @@ Tlačítkem **🔍 Hledat** se filtr použije, **✕ Vymazat** vrátí všechny 
 | **Stran** | Počet stran. |
 | **Akce** | **🔍** detail záznamu, **↺** reindexace dokumentu. |
 
+![Tabulka – název, autor a UUID](https://github.com/user-attachments/assets/305a5c03-24db-4495-b4fd-c22cf2b0297a)
+
+![Tabulka – rok, typ, licence a akce](https://github.com/user-attachments/assets/b176fbb0-4f0e-4184-b71a-c91cd7940dc3)
+
 Tlačítka **☑ Vše** a **☐ Zrušit** nad tabulkou vyberou / zruší výběr všech záznamů na stránce.
 
 ---
@@ -68,7 +77,7 @@ Tlačítka **☑ Vše** a **☐ Zrušit** nad tabulkou vyberou / zruší výběr
 
 Ikona **🔍** v řádku otevře okno s detailem dokumentu.
 
-![Detail záznamu](https://github.com/user-attachments/assets/73edf93b-7c3b-4061-a21a-ad82382d682f)
+![Detail záznamu](https://github.com/user-attachments/assets/4ab7402e-418d-42a6-a329-81f671105b0b)
 
 V detailu jsou:
 
@@ -82,7 +91,9 @@ V detailu jsou:
 
 Po zaškrtnutí jednoho nebo více záznamů se ve spodní liště zobrazí počet vybraných (*Vybráno: N*) a zpřístupní se hromadné akce. Akce typu *Zařadit* otevírají malé okno, ve kterém se zvolí cílová hodnota a operace se potvrdí.
 
-![Hromadné akce – nastavení licence](https://github.com/user-attachments/assets/f7756b2c-f2f1-4f9d-a69a-fa81c819a53d)
+![Výběr záznamů a nastavení licence](https://github.com/user-attachments/assets/df36c009-1ff8-4a3c-951a-b4a92ddbe606)
+
+![Akce Zařadit a Indexace](https://github.com/user-attachments/assets/e13f42ab-a4a6-40dd-bc26-b2152214424f)
 
 ### Kopírovat
 
