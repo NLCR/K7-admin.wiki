@@ -12,7 +12,7 @@ Přístupy zaznamenané statistikami Krameria. Každý den se vyhodnocuje samost
 
 1. Zadejte období **Od / Do** a práh **Alespoň přístupů za den**.
 2. Klikněte na **Načíst IP přehled** – zobrazí se IP adresy, které v některém dni práh překročily.
-3. U adresy lze zjistit lokaci (**🔍**) a navrhnout zákaz. **Zákaz se uloží až po potvrzení.**
+3. Z přehledu lze adresu zakázat – **zákaz se uloží až po potvrzení.**
 
 Tlačítko **Přidat ruční zákaz** umožní zakázat konkrétní adresu bez načítání přehledu.
 
@@ -22,6 +22,7 @@ Seznam aktivních zákazů se sloupci **IP adresa**, **Důvod**, **Platí do** (
 
 - **Zobrazit i vypršené a odvolané** – zobrazí i neaktivní zákazy,
 - **↻ Obnovit** – načte seznam znovu,
+- **🔍** u IP adresy – zjistí lokaci adresy,
 - **Zrušit zákaz** – odvolá zákaz u dané adresy,
 - **Stáhnout pravidla Apache / nginx** – stáhne aktuální zákazy jako konfiguraci pro webový server.
 
